@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>RAMOLLO THAPELO PORTFOLIO</title>
+        <link rel="stylesheet" href="styless.css">
+    </head>
+    <body>
+        <nav>
+            <h2 class="logo">Thapelo<span>dev</span></h2>
+            <ul>
+                <li><a href="#about">about</a></li>
+                <li><a href="#skills">skills</a></li>
+                <li><a href="#projects">projects</a> </li>
+                <li><a href="#contacts">contacts</a> </li>
+            </ul>
+        </nav>
+        <header>
+            <h1><span>RAMOLLO THAPELO CLIFORD</span></h1>
+            <p>SYSTEM ANALYST</p>
+        </header>
+        <section id="about" class="about">
+            <h2>about me</h2>
+            <img src="me.jpeg" alt="Thapelo Ramollo" class="profile-pic">
+            <p>My Name is Ramollo Thapelo, information systems student filled with passsion to take on the corprate industry</p>
+            <a href="#projects" class="btn">View my work</a>
+        </section>
+        <section id="skills" class="skills" >
+            <h2>skills</h2>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>PYTHON Beginner</li>
+                <li>Github(basics)</li>
+                <li>Microsoft-suite</li>
+            </ul>
+        </section>
+        <section id="Projects" class="projects" >
+            <h2>Projects</h2>
+            <div class="projects-container">
+            <div class="project-card"> 
+                <h3>Personal portfolio website</h3>
+                <p>A simple website built using html and css to showcase my skills</p>
+            </div>
+            <div class="project-card">
+                <h3>Microsoft Access</h3>
+                <p> An inventory management database that run queries and reports</p>
+            </div>
+            <div class="project-card">
+                <h3>Tables and forms in html</h3>
+                <p>tabluar form is the best way to present and view data on the web</p>
+
+            </div>
+            </div>
+        </section>
+        <section id="Contact" class="contact">
+            <h2>Contacts</h2>
+            <p>Have any question contact me</p>
+            <p>Email: <a href="malito:ramollocliford@gmai;.com">ramollocliford@gmail.com</a> </p>
+            <p>Phone number: 0761116621</p>
+            <a href="www.linkedin.com/in/thapelo-ramollo-0092b8323">linkedinprof</a>
+
+        </section>
+        <footer>
+            <p>© 2025 RAMOLLO LEGION</p>
+        </footer>
+        <script>
+            const sections = document.querySelectorAll('section');
+            const revealsection = () => {
+                const triggerbottom = window.innerHeight * 0.85;
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect (). top;
+                if (sectionTop < triggerBottom) {
+                    section.classlist.add('visible');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealSection);
+        window.addEventListener('load', revealSection);
+        </script>
+    </body>
+</html>
