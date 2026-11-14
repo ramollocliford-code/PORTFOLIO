@@ -1,4 +1,6 @@
-* {
+*
+
+ {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -13,11 +15,11 @@ header {
     background: #1a1a1a;
     color: white;
     text-align: center;
-    padding: 2rem 1rem;
+    padding: 3rem 1rem;
 }
 header h1 {
     font-size: 2.5rem;
-    color: #111;
+    color: #ffffff;
     margin-bottom: 10px;
 }
 header p {
@@ -68,6 +70,7 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: #1a1a1a;
     color: white;
     padding: 15px 20px;
 }
@@ -237,10 +240,7 @@ footer {
 html {
     scroll-behavior: smooth;
 }
-section {
-    opacity: 1;
-    transform: translateY(0);
-}
+
 .profile-pic {
     width: 150px;
     height: 150px;
@@ -250,3 +250,333 @@ section {
     margin: 20px auto;
     border: 3px solid #00aaff;
 }
+/* Scroll Reveal Animation */
+
+section {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* Mobile Navigation */
+
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.profile-pic {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00aaff;
+}
+
+.about-text {
+    max-width: 600px;
+    text-align: left;
+}
+
+.about-text h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+}
+.project-intro {
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.project-card span {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 12px;
+    background: #e0f5ff;
+    color: #0077aa;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.contact-details {
+    margin-top: 25px;
+}
+
+.contact-details p {
+    margin: 18px 0;
+}
+
+.contact-details a {
+    color: #0088cc;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-details a:hover {
+    color: #005580;
+    text-decoration: underline;
+}
+
+/* Hero Section */
+
+.hero {
+    background: #1a1a1a;
+    color: white;
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hero-greeting {
+    color: #00aaff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.hero h1 span,
+.hero h2 span {
+    color: #00aaff;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: #ccc;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #00aaff;
+    color: #00aaff;
+}
+
+.btn-outline:hover {
+    background: #00aaff;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero h2 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Fix Navigation Logo */
+
+nav .logo {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+nav .logo span {
+    color: #00aaff;
+}
+
+/* GitHub Section */
+
+.github {
+    text-align: center;
+    background: #1a1a1a;
+    color: white;
+    padding: 60px 20px;
+}
+
+.github h2 {
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.github p {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.github .btn {
+    background: #00aaff;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.github .btn:hover {
+    background: #0088cc;
+    transform: translateY(-3px);
+}
+
+.github-projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.github-card {
+    background: #292929;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.github-card:hover {
+    transform: translateY(-8px);
+}
+
+.github-card h3 {
+    color: #00aaff;
+    margin-bottom: 15px;
+}
+
+.github-card p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.github-card a {
+    color: #00aaff;
+    font-weight: bold;
+}
+
+/* Professional Footer */
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+footer h3 span {
+    color: #00aaff;
+}
+
+footer p {
+    color: #aaa;
+    margin: 12px 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #00aaff;
+}
+
+.copyright {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    font-size: 0.85rem;
+}
+

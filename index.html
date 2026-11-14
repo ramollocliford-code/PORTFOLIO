@@ -8,24 +8,69 @@
     </head>
     <body>
         <nav>
-            <h2 class="logo">Thapelo<span>dev</span></h2>
-            <ul>
-                <li><a href="#about">about</a></li>
-                <li><a href="#skills">skills</a></li>
-                <li><a href="#projects">projects</a> </li>
-                <li><a href="#contacts">contacts</a> </li>
-            </ul>
-        </nav>
-        <header>
-            <h1><span>RAMOLLO THAPELO CLIFORD</span></h1>
-            <p>SYSTEM ANALYST</p>
-        </header>
-        <section id="about" class="about">
-            <h2>about me</h2>
-            <img src="me.jpeg" alt="Thapelo Ramollo" class="profile-pic">
-            <p>My Name is Ramollo Thapelo, information systems student filled with passsion to take on the corprate industry</p>
-            <a href="#projects" class="btn">View my work</a>
-        </section>
+    <h2 class="logo">Thapelo<span>dev</span></h2>
+
+    <ul id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#Projects">Projects</a></li>
+        <li><a href="#Contact">Contacts</a></li>
+        <li><a href="#github">GitHub</a></li>
+    </ul>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+        ☰
+    </div>
+</nav>
+        
+<header class="hero">
+    <div class="hero-content">
+        <p class="hero-greeting">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>RAMOLLO THAPELO CLIFORD</span></h1>
+
+        <h2>I'm a <span id="typing"></span></h2>
+
+        <p class="hero-description">
+            Information Systems student passionate about technology,
+            business analysis and software development.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#Projects" class="btn">View My Work</a>
+            <a href="#Contact" class="btn btn-outline">Contact Me</a>
+        </div>
+    </div>
+</header>
+       <section id="about" class="about">
+    <h2>About Me</h2>
+
+    <div class="about-container">
+
+        <img src="me.jpeg" alt="Thapelo Ramollo" class="profile-pic">
+
+        <div class="about-text">
+            <h3>Hi, I'm Thapelo Ramollo</h3>
+
+            <p>
+                I am an Information Systems student passionate about
+                technology, business processes and software development.
+                I am interested in pursuing a career in System Analysis,
+                Business Analysis and System Development.
+            </p>
+
+            <p>
+                I enjoy learning new technologies, solving problems
+                and developing systems that improve business operations.
+            </p>
+
+            <a href="#Projects" class="btn">View My Work</a>
+
+            <a href="CV.pdf" class="btn" download>Download CV</a>
+        </div>
+
+    </div>
+</section>
         <section id="skills" class="skills" >
             <h2>skills</h2>
             <ul>
@@ -33,50 +78,195 @@
                 <li>PYTHON Beginner</li>
                 <li>Github(basics)</li>
                 <li>Microsoft-suite</li>
+                <li>Visual c#</li>
+                <li>VS STUDIO</li>
             </ul>
         </section>
         <section id="Projects" class="projects" >
             <h2>Projects</h2>
-            <div class="projects-container">
-            <div class="project-card"> 
-                <h3>Personal portfolio website</h3>
-                <p>A simple website built using html and css to showcase my skills</p>
-            </div>
-            <div class="project-card">
-                <h3>Microsoft Access</h3>
-                <p> An inventory management database that run queries and reports</p>
-            </div>
-            <div class="project-card">
-                <h3>Tables and forms in html</h3>
-                <p>tabluar form is the best way to present and view data on the web</p>
+           <section id="Projects" class="projects">
 
-            </div>
-            </div>
-        </section>
-        <section id="Contact" class="contact">
-            <h2>Contacts</h2>
-            <p>Have any question contact me</p>
-            <p>Email: <a href="malito:ramollocliford@gmai;.com">ramollocliford@gmail.com</a> </p>
-            <p>Phone number: 0761116621</p>
-            <a href="www.linkedin.com/in/thapelo-ramollo-0092b8323">linkedinprof</a>
+    <h2>My Projects</h2>
+    <p class="project-intro">Some of the systems and applications I have worked on.</p>
 
-        </section>
-        <footer>
-            <p>© 2025 RAMOLLO LEGION</p>
-        </footer>
-        <script>
-            const sections = document.querySelectorAll('section');
-            const revealsection = () => {
-                const triggerbottom = window.innerHeight * 0.85;
-            sections.forEach(section => {
-                const sectionTop = section.getBoundingClientRect (). top;
-                if (sectionTop < triggerBottom) {
-                    section.classlist.add('visible');
-                }
-            });
-        };
-        window.addEventListener('scroll', revealSection);
-        window.addEventListener('load', revealSection);
-        </script>
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p>A personal website designed to showcase my skills, background and projects.</p>
+            <span>HTML | CSS | JavaScript</span>
+        </div>
+
+        <div class="project-card">
+            <h3>Sales Inventory Management (SIM)</h3>
+            <p>An inventory management system designed to capture sales and manage stock.</p>
+            <span>C# | Windows Forms | SQL</span>
+        </div>
+
+        <div class="project-card">
+            <h3>Attendance Management System</h3>
+            <p>A school attendance system designed to capture and manage learner attendance.</p>
+            <span>C# | Windows Forms | SQL</span>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="github" class="github">
+    <h2>My GitHub</h2>
+
+    <p>
+        Explore my coding journey, projects and development work.
+    </p>
+
+    <div class="github-projects">
+
+        <div class="github-card">
+            <h3>Sales Inventory Management</h3>
+            <p>A sales recording and inventory management system.</p>
+            <a href="https://github.com/ramollocliford-code/Sales-Inventory-Management"
+               target="_blank">View Repository</a>
+        </div>
+
+        <div class="github-card">
+            <h3>Attendance Management System</h3>
+            <p>A Windows Forms attendance management prototype.</p>
+            <a href="https://github.com/ramollocliford-code/Attendance-Management-system"
+               target="_blank">View Repository</a>
+        </div>
+
+        <div class="github-card">
+            <h3>Portfolio</h3>
+            <p>My personal portfolio website.</p>
+            <a href="https://github.com/ramollocliford-code/PORTFOLIO"
+               target="_blank">View Repository</a>
+        </div>
+
+    </div>
+
+    <a href="https://github.com/ramollocliford-code"
+       target="_blank" class="btn">
+        Visit My GitHub Profile
+    </a>
+</section>
+
+        
+<section id="Contact" class="contact">
+    <h2>Get In Touch</h2>
+
+    <p>Interested in working together or have an opportunity? Feel free to contact me.</p>
+
+    <div class="contact-details">
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:ramollocliford@gmail.com">
+                ramollocliford@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>Phone:</strong>
+            <a href="tel:0761116621">
+                0761116621
+            </a>
+        </p>
+
+        <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/thapelo-ramollo-0092b8323/"
+               target="_blank">
+                Visit My LinkedIn Profile
+            </a>
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    <h3>Thapelo<span>dev</span></h3>
+
+    <p>Building my future through technology and innovation.</p>
+
+    <div class="footer-links">
+        <a href="https://github.com/ramollocliford-code"
+           target="_blank">GitHub</a>
+
+        <a href="https://www.linkedin.com/in/thapelo-ramollo-0092b8323/"
+           target="_blank">LinkedIn</a>
+
+        <a href="#about">About Me</a>
+
+        <a href="#Contact">Contact</a>
+    </div>
+
+    <p class="copyright">
+        &copy; 2026 Ramollo Legion. All Rights Reserved.
+    </p>
+</footer>
+
+       <script>
+    const sections = document.querySelectorAll('section');
+
+    const revealSection = () => {
+        const triggerBottom = window.innerHeight * 0.85;
+
+        sections.forEach(section => {
+            const sectionTop = section.getBoundingClientRect().top;
+
+            if (sectionTop < triggerBottom) {
+                section.classList.add('visible');
+            }
+        });
+    };
+
+    window.addEventListener('scroll', revealSection);
+    window.addEventListener('load', revealSection);
+    function toggleMenu() {
+    const navLinks = document.getElementById('nav-links');
+
+    navLinks.classList.toggle('active');
+}
+
+const typingElement = document.getElementById("typing");
+
+const professions = [
+    "System Analyst",
+    "Business Analyst",
+    "System Developer"
+];
+
+let professionIndex = 0;
+let characterIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+    const currentProfession = professions[professionIndex];
+
+    if (deleting) {
+        characterIndex--;
+    } else {
+        characterIndex++;
+    }
+
+    typingElement.textContent =
+        currentProfession.substring(0, characterIndex);
+
+    let speed = deleting ? 50 : 100;
+
+    if (!deleting && characterIndex === currentProfession.length) {
+        deleting = true;
+        speed = 1500;
+    } else if (deleting && characterIndex === 0) {
+        deleting = false;
+        professionIndex = (professionIndex + 1) % professions.length;
+    }
+
+    setTimeout(typeEffect, speed);
+}
+
+typeEffect();
+</script>
     </body>
 </html>
